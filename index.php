@@ -265,7 +265,7 @@
                     </div>
                 </div>
 
-                <div class="feature-card">
+                <div class="feature-card2">
                     <div class="feature-icon">
                         <i class="bi bi-calendar-check"></i>
                     </div>

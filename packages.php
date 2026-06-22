@@ -98,7 +98,7 @@
             <p>City of Lights</p>
         </div>
 
-        <img src="images/package-paris.jpg" alt="Paris">
+        <img src="images/packages-paris.jpg" alt="Paris">
     </a>
 
     <!-- Sydney -->
@@ -110,16 +110,16 @@
             <p>Adventure & Beaches</p>
         </div>
 
-        <img src="images/sydney.jpg" alt="Sydney">
+        <img src="images/packages-sydney.jpg" alt="Sydney">
     </a>
 
-    <!-- Tokyo -->
+    <!-- Italy -->
     <a href="package-details.php?destination=tokyo" class="poster-card tokyo-card">
     <div class="card-overlay"></div>
 
     <div class="poster-header">
-            <h2>TOKYO</h2>
-            <p>Modern Meets Tradition</p>
+            <h2>Italy</h2>
+            <p>Coastal Village Harbor</p>
         </div>
 
         <img src="images/japan.jpg" alt="Tokyo">

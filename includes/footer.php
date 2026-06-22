@@ -6,8 +6,11 @@
             <!-- About -->
             <div class="col-lg-5 mb-5">
                 <h3 class="footer-logo">
-                    GlobeTrek Adventures
-                </h3>
+                   <a href="index.php" class="navbar-brand">
+                     <img src="images/logo.png" alt="Logo">
+                  </a>
+                  <br>
+                  
                 <p class="footer-text">
                     GlobeTrek Adventures is a modern travel platform designed
                     to provide unforgettable travel experiences, destination
